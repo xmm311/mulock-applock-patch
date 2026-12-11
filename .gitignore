@@ -1,0 +1,15 @@
+# 构建产物与临时文件
+*.idsig
+work/
+build/
+fixpkg/
+dec/
+out/
+
+# 原版 APK（不随仓库分发）
+orig.apk
+*.original.apk
+
+# Python
+__pycache__/
+*.pyc
